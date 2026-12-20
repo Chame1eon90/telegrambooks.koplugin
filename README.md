@@ -4,10 +4,6 @@
 
 **[Скачать TelegramBooks.zip](https://raw.githubusercontent.com/Chame1eon90/telegrambooks.koplugin/main/TelegramBooks.zip)** · [Что изменилось](changes.txt) · [Сообщить о проблеме](https://github.com/Chame1eon90/telegrambooks.koplugin/issues)
 
-## Если уже стоит версия 0.1.0
-
-Один раз установи новую версию вручную по инструкции ниже. В 0.1.0 ещё нет кнопки обновления. Сохрани папку `koreader/settings/` и папку с книгами. Повторный ввод токена и привязка для того же бота не нужны.
-
 ## Установка на Kindle
 
 1. Полностью закрой KOReader. Подключи Kindle к компьютеру по USB.
