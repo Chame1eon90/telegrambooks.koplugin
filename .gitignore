@@ -1,0 +1,9 @@
+*.token
+*.token.new
+gkindle.json*
+settings/
+*.part
+*.previous/
+*.new/
+__pycache__/
+.DS_Store
